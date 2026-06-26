@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 - Caleb Asante - Web Developer & Graphic Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-detail {
+            padding: 10rem 0 5rem;
+            margin-top: 80px;
+            min-height: calc(100vh - 80px);
+        }
+
+        .project-detail__header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .project-detail__title {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .project-detail__image {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 3rem;
+        }
+
+        .project-detail__info {
+            background: var(--color-light);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+        }
+
+        .project-detail__description {
+            font-size: 1.1rem;
+            color: var(--color-gray-dark);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-detail__tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .project-detail__back {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--color-secondary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .project-detail__back:hover {
+            transform: translateX(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .project-detail {
+                padding: 5rem 0;
+                margin-top: 100px;
+            }
+
+            .project-detail__title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a href="index.html" class="logo">
+                <span class="logo__text">CA</span>
+            </a>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="index.html#service" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="index.html#work" class="nav__link">Work</a></li>
+                    <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="project-detail">
+        <div class="container">
+            <a href="index.html#work" class="project-detail__back">← Back to Work</a>
+            
+            <div class="project-detail__header">
+                <h1 class="project-detail__title">Project 2</h1>
+            </div>
+
+            <img src="img/smooth animations.png" alt="Project 2" class="project-detail__image">
+
+            <div class="project-detail__info">
+                <p class="project-detail__description">
+                    Interactive application with smooth animations and intuitive user interface. This project demonstrates advanced JavaScript techniques and creative CSS animations to deliver an engaging user experience.
+                </p>
+                <p class="project-detail__description">
+                    The application features interactive elements with smooth transitions, carefully timed animations that respond to user interactions, and a clean, modern design that keeps users engaged throughout their journey.
+                </p>
+                
+                <div class="project-detail__tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Frontend</span>
+                    <span class="tag">Animations</span>
+                    <span class="tag">Interactive</span>
+                </div>
+
+                <a href="index.html#contact" class="btn btn--primary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <h2 class="section__title section__title--light">Let's Create Something Amazing</h2>
+            <p class="section__subtitle section__subtitle--light">Have a project in mind? I'd love to hear from you!</p>
+            
+            <div class="footer__content">
+                <form class="contact__form">
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" class="form__input" placeholder="Your Email" required>
+                    </div>
+                    <div class="form__group">
+                        <textarea class="form__input form__textarea" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Send Message</button>
+                </form>
+                
+                <div class="contact__info">
+                    <div class="contact__item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:caleb@example.com">asantekweku61@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Tema Comm. 25 - Ghana</p>
+                        </div>
+                    </div>
+                    <div class="contact__socials">
+                        <h4>Follow Me / Chat Me</h4>
+                        <div class="socials__links">
+                            <a href="https://www.facebook.com/share/18ezUmdMkA/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://wa.me/233551451851" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                             <a href="https://www.linkedin.com/in/caleb-asiedu-asante" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/mrblaq626" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="footer__copyright">&copy; 2026 Caleb Asante. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
